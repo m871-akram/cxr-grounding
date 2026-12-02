@@ -1,4 +1,4 @@
-"""Checks after the first audit (PLAN.md, 2026-09-29): does MedGemma follow the anatomy?
+"""Checks after the first audit: does MedGemma follow the anatomy?
 
     python -m cxr.dose run       # dose-response edits, blur control, measures, MedGemma scores
     python -m cxr.dose gallery   # effusion shams listed in results/effusion_sham_gallery.csv
@@ -213,7 +213,7 @@ def heart_intensity(original: np.ndarray, edited: np.ndarray, heart: np.ndarray,
 
 
 def followup(args: argparse.Namespace) -> None:
-    """Checks decided on 2026-09-30 (PLAN.md): (a) effusion dose-response on the first 100 effusion
+    """Checks decided on 2026-09-30 (docs/lab_notebook.md): (a) effusion dose-response on the first 100 effusion
     source films (mask depth at 5 levels, 1.0 = the audit's edits, reused); (b) cardiomegaly shams
     at growth 0 and 0.06 on the dose films, same seeds; both measured and scored like the dose run
     -> results/dose2_measures.csv, results/dose2_scores_<model>.csv. (c) intensity change inside the

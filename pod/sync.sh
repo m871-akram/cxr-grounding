@@ -17,7 +17,7 @@ case "${1:-}" in
     rsync -rlptz --delete \
       --exclude=.git/ --exclude=/data/ --exclude=/outputs/ --exclude=/results/ --exclude=/logs/ \
       --exclude=.venv/ --exclude=__pycache__/ --exclude=.ipynb_checkpoints/ --exclude=.DS_Store \
-      --exclude='CLAUDE*.md' --exclude=/papers/ --exclude=/COMMIT --exclude=/CODE_SHA256 \
+      --exclude='*.md' --exclude=/papers/ --exclude=/COMMIT --exclude=/CODE_SHA256 \
       ./ "$REMOTE/"
     # The pod has no .git: the commit of the pushed code goes to COMMIT, for run logs and manifests.
     # Untracked code counts as uncommitted; results/ is not pushed, so it does not count.

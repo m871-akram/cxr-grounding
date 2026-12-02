@@ -1,4 +1,4 @@
-"""Pilot reader study (PLAN.md, section 7): 100 test-split images, 50 real and 50 edited, rated blind
+"""Pilot reader study (docs/lab_notebook.md, section 7): 100 test-split images, 50 real and 50 edited, rated blind
 by three clinicians who do not read chest X-rays every day.
 
     python -m cxr.reader select   # the images, fixed seed -> outputs/reader/key.csv, originals.txt
@@ -6,7 +6,7 @@ by three clinicians who do not read chest X-rays every day.
 
 Runs on the Mac from the results/ tables and the downloaded images (no torch). The key, which says
 which image is real or edited, stays in outputs/ (not in git) until every reader has answered; its
-SHA-256 is recorded in PLAN.md before any reader sees an image.
+SHA-256 is recorded in docs/lab_notebook.md before any reader sees an image.
 """
 from __future__ import annotations
 

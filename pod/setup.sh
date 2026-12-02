@@ -25,8 +25,8 @@ source "$REPO/pod/env.sh"
 # Constraints file: pip must keep the template's torch and torchvision, or fail; never replace them.
 python -c "import torch, torchvision; print(f'torch=={torch.__version__}\ntorchvision=={torchvision.__version__}')" \
   > /tmp/torch-pins.txt
-echo "Installing requirements.txt (first run on a new volume: a few minutes)"
-pip install -q -r "$REPO/requirements.txt" -c /tmp/torch-pins.txt
+echo "Installing pod/requirements.txt (first run on a new volume: a few minutes)"
+pip install -q -r "$REPO/pod/requirements.txt" -c /tmp/torch-pins.txt
 
 # 4. Interactive shells (ssh cxr-pod) start with the environment, in the repo.
 grep -qs 'pod/env.sh' ~/.bashrc || echo "source $REPO/pod/env.sh && cd $REPO" >> ~/.bashrc

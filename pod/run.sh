@@ -1,7 +1,7 @@
 #!/bin/bash
 # Start a long run on the pod in a tmux session; its output is appended to /workspace/logs/<name>.log.
 #   bash pod/run.sh data  "bash pod/data.sh"
-#   bash pod/run.sh audit "python -m cxr.audit --finding cardiomegaly"
+#   bash pod/run.sh audit "python -m cxr.audit run --model 4b"
 #   bash pod/run.sh generate "python -m cxr.edit generate" terminate   # removes the pod at the end
 # Follow it: tail -f /workspace/logs/<name>.log   (or tmux attach -t <name>, and Ctrl-b d to leave)
 set -euo pipefail

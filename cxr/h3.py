@@ -1,4 +1,4 @@
-"""H3 (PLAN.md, section 4): does LoRA fine-tuning on diffusion counterfactuals transfer to real films?
+"""H3 (docs/lab_notebook.md, section 4): does LoRA fine-tuning on diffusion counterfactuals transfer to real films?
 The training data first:
 
     python -m cxr.h3 generate --test   # 2 source films per set, into outputs/h3_test: tests the code
@@ -39,7 +39,7 @@ SETS = {  # set: (source films, growths of the additions); every film also gets 
     "train": (750, GROWTHS),               # E
 }
 RADEDIT_REPOS = ["microsoft/radedit", "stabilityai/sdxl-vae", "microsoft/BiomedVLP-BioViL-T"]
-MARGIN = 0.025  # training examples with a CTR within this of 0.5 are dropped (PLAN.md, H3)
+MARGIN = 0.025  # training examples with a CTR within this of 0.5 are dropped (docs/lab_notebook.md, H3)
 
 
 def commit() -> str:

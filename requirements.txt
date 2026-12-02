@@ -1,19 +1,9 @@
-# Pod only: pod/setup.sh installs this into a venv that reuses the template's PyTorch 2.8 (CUDA 12.8),
-# so torch and torchvision are not listed. The Mac notebooks need only pandas, numpy, matplotlib,
-# scikit-learn and jupyter.
-diffusers>=0.30
-transformers>=4.50      # Gemma 3 / MedGemma support
-accelerate>=1.0
-peft>=0.13
-datasets>=3.0
-huggingface_hub>=0.34   # the `hf` command line (hf auth login)
-torchxrayvision>=1.2
-scikit-image
-opencv-python-headless
+# The six chapters in notebooks/. Tested with Python 3.12, numpy 2.4, pandas 3.0, matplotlib 3.11,
+# scikit-learn 1.9 and scipy 1.18. The GPU pipeline in cxr/ has its own list: pod/requirements.txt.
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+scikit-learn>=1.4
+scipy>=1.11
 pillow
-numpy
-pandas
-pyarrow
-matplotlib
-torchmetrics
-tqdm
+jupyter

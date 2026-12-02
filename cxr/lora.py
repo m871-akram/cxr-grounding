@@ -1,4 +1,4 @@
-"""H3 (PLAN.md, section 4): LoRA fine-tuning of MedGemma 4B on real films (R), RadEdit edits (E) or
+"""H3 (docs/lab_notebook.md, section 4): LoRA fine-tuning of MedGemma 4B on real films (R), RadEdit edits (E) or
 both (RE), and the evaluation of every model through one path.
 
     python -m cxr.lora overfit                         # 32 examples, 50 steps: the checks of the wiring
@@ -127,7 +127,7 @@ def training_data(arm: str) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
             assert (int(g["label"].sum()), int((g["label"] == 0).sum())) == (row["yes"], row["no"]), (arm_name, which)
     n = min([N_PER_CLASS] + [int(((d["set"] == "train") & (d["label"] == c)).sum()) for d in (real, edits) for c in (0, 1)])
     if n < N_PER_CLASS:
-        print(f"Only {n} examples in the smallest class: N = {2 * n} for every arm (PLAN.md, H3)", flush=True)
+        print(f"Only {n} examples in the smallest class: N = {2 * n} for every arm (docs/lab_notebook.md, H3)", flush=True)
     balanced = lambda d: pd.concat([d[d["label"] == c].sample(n=n, random_state=0) for c in (1, 0)])
     r_train, e_train = balanced(real[real["set"] == "train"]), balanced(edits[edits["set"] == "train"])
     rv = real[real["set"] == "val"]

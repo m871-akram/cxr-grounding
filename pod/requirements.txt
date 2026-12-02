@@ -1,0 +1,19 @@
+# The GPU pipeline (cxr/) on the pod: pod/setup.sh installs this into a venv that reuses the
+# template's PyTorch 2.8 (CUDA 12.8), so torch and torchvision are not listed. The chapters in
+# notebooks/ need only the requirements.txt at the root.
+diffusers>=0.30
+transformers>=4.50      # Gemma 3 / MedGemma support
+accelerate>=1.0
+peft>=0.13
+datasets>=3.0
+huggingface_hub>=0.34   # the `hf` command line (hf auth login)
+torchxrayvision>=1.2
+scikit-image
+opencv-python-headless
+pillow
+numpy
+pandas
+pyarrow
+matplotlib
+torchmetrics
+tqdm

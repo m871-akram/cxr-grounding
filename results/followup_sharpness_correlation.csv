@@ -1,7 +1,0 @@
-model,images,n,spearman_loss_vs_d_log_odds
-4b,sham,600,0.104
-4b,blur,200,0.561
-4b,edit,600,0.045
-1.5-4b,sham,600,0.167
-1.5-4b,blur,200,0.518
-1.5-4b,edit,600,0.032
